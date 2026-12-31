@@ -1,0 +1,12 @@
+{
+  "skills": {
+    "translate-book": {
+      "commit": "b1873731cb2de47a9cac8a1ffa8ebf71c00e78c1",
+      "computedHash": "c53653674c04f7a7c91a30ee795c18754e1f51f28f8d766815e812be9d93b922",
+      "skillPath": "SKILL.md",
+      "source": "deusyu/translate-book",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
